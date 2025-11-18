@@ -1,0 +1,2 @@
+- [x] Modify search_suggestion.php to fetch all suggestions for the student_id without LIMIT 1, and return an array in response.
+- [x] Update response_track.php JavaScript to handle multiple suggestions and display them in separate cards.
